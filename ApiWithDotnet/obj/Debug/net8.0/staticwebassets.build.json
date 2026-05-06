@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Q6Dwj53ZNN4QDa7DZiTy7X30OreCsAXiirzeRmWWYx8=",
+  "Source": "ApiWithDotnet",
+  "BasePath": "_content/ApiWithDotnet",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
